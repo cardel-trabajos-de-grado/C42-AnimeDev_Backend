@@ -11,6 +11,7 @@ Versión anterior de la API de AnimeDev: un servicio en NestJS que consulta Jika
 | Año | 2026 |
 | Repositorios del trabajo | [C42-AnimeDev2.0](https://github.com/cardel-trabajos-de-grado/C42-AnimeDev2.0) (aplicación Android), [C42-AnimeDev2.0_Backend](https://github.com/cardel-trabajos-de-grado/C42-AnimeDev2.0_Backend) (API y recomendador), [C42-AnimeDev](https://github.com/cardel-trabajos-de-grado/C42-AnimeDev) (primera versión de la aplicación) y [C42-AnimeDev_Backend](https://github.com/cardel-trabajos-de-grado/C42-AnimeDev_Backend) (versión anterior de la API) |
 | Repositorio original | [dancuest/AnimeDev_Backend](https://github.com/dancuest/AnimeDev_Backend) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C42-animedev-web/ |
 
 ## De qué trata
 
